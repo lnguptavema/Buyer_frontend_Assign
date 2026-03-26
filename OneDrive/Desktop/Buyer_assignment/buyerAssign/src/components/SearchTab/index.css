@@ -1,0 +1,63 @@
+/* Search Bar Styles */
+.searchbar-container {
+  position: relative;
+  display: flex;
+  align-items: center;
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 0.75rem 1rem;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+  max-width: 400px;
+  margin-bottom: 2rem;
+}
+
+.searchbar-container:focus-within {
+  border-color: #667eea;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+.searchbar-icon {
+  width: 20px;
+  height: 20px;
+  color: #6b7280;
+  margin-right: 0.75rem;
+}
+
+.searchbar-input {
+  flex: 1;
+  border: none;
+  background: transparent;
+  outline: none;
+  font-size: 1rem;
+  color: #1f2937;
+  placeholder-color: #9ca3af;
+}
+
+.searchbar-input::placeholder {
+  color: #9ca3af;
+}
+
+.searchbar-clear-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  border: none;
+  background: none;
+  cursor: pointer;
+  color: #6b7280;
+  margin-left: 0.5rem;
+  border-radius: 4px;
+  transition: color 0.2s ease;
+}
+
+.searchbar-clear-btn:hover {
+  color: #ef4444;
+}
+
+.searchbar-clear-icon {
+  width: 16px;
+  height: 16px;
+}

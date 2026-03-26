@@ -1,0 +1,206 @@
+.tableBody {
+  width: 100vw;
+}
+.overflow-x-auto {
+  overflow-x: auto;
+}
+.iconUserName {
+  display:flex;
+  align-items: center;  
+  justify-content: center;
+  
+}
+.w-full {
+  width: 100%;
+}
+
+.border-b {
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.border-border {
+  border-color: #e5e7eb;
+}
+
+.text-left {
+  text-align: left;
+}
+
+.py-3 {
+  padding-top: 0.75rem;
+  padding-bottom: 0.75rem;
+}
+
+.px-4 {
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+.text-xs {
+  font-size: 0.75rem;
+}
+
+.font-semibold {
+  font-weight: 600;
+}
+
+.uppercase {
+  text-transform: uppercase;
+}
+
+.tracking-wider {
+  letter-spacing: 0.05em;
+}
+
+.text-muted-foreground {
+  color: #6b7280;
+}
+
+.cursor-pointer {
+  cursor: pointer;
+}
+
+.select-none {
+  user-select: none;
+}
+
+.hover\:text-foreground:hover {
+  color: #1f2937;
+}
+
+.transition-colors {
+  transition: color 0.15s ease-in-out;
+}
+
+.inline-flex {
+  display: inline-flex;
+}
+
+.items-center {
+  align-items: center;
+}
+
+.gap-1\.5 {
+  gap: 0.375rem;
+}
+
+.h-3\.5 {
+  height: 0.875rem;
+}
+
+.w-3\.5 {
+  width: 0.875rem;
+}
+
+.text-primary {
+  color: #667eea;
+}
+
+.py-4 {
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+}
+
+.flex {
+  display: flex;
+}
+
+.gap-3 {
+  gap: 0.75rem;
+}
+
+.h-9 {
+  height: 2.25rem;
+}
+
+.w-9 {
+  width: 2.25rem;
+}
+
+.rounded-full {
+  border-radius: 9999px;
+}
+
+.bg-primary\/10 {
+  background-color: rgba(102, 126, 234, 0.1);
+}
+
+.flex-shrink-0 {
+  flex-shrink: 0;
+}
+
+.text-sm {
+  font-size: 0.875rem;
+}
+
+.font-medium {
+  font-weight: 500;
+}
+
+.text-foreground {
+  color: #1f2937;
+}
+
+.\@ {
+  color: #6b7280;
+}
+
+.hidden {
+  display: none;
+}
+
+.md\:table-cell {
+  display: table-cell;
+}
+
+.h-4 {
+  height: 1rem;
+}
+
+.w-4 {
+  width: 1rem;
+}
+
+.group:hover .group-hover\:text-primary {
+  color: #667eea;
+}
+
+.group-hover\:text-primary {
+  transition: color 0.15s ease-in-out;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.py-16 {
+  padding-top: 4rem;
+  padding-bottom: 4rem;
+}
+
+.border-border\/50 {
+  border-color: rgba(229, 231, 235, 0.5);
+}
+
+.last\:border-0:last-child {
+  border-bottom: none;
+}
+
+.hover\:bg-secondary\/50:hover {
+  background-color: rgba(249, 250, 251, 0.5);
+}
+
+.bg-secondary\/50 {
+  background-color: rgba(249, 250, 251, 0.5);
+}
+
+.user-table td {
+  padding: 1rem;
+  vertical-align: middle;
+}
+
+.user-table caption {
+  margin-top: 1rem;
+  font-size: 0.875rem;
+  color: hsl(var(--muted-foreground));
+}
